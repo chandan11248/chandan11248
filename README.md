@@ -24,7 +24,7 @@
   align="right" 
   alt="Animated ASCII art: a hero sits on a fortress battlement at sunset as the pagoda city slides past from right to left, then dives from the walls" 
   width="400"
-  src="inari-ascii.svg">
+  src="inari-ascii.webp">
 
 ### 👨‍💻 About Me
 
